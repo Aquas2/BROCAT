@@ -2,11 +2,11 @@
   "name": "CATOSHI",
   "symbol": "CATOSHI",
   "description": "Structured Market Tokens",
-  "image": "https://raw.githubusercontent.com/Aquas2/BROCAT/refs/heads/main/BRO%20CAT%20.png",
+  "image": "https://raw.githubusercontent.com/Aquas2/BROCAT/refs/heads/main/CATOSHI.png",
   "properties": {
     "files": [
       {
-        "uri": "https://raw.githubusercontent.com/Aquas2/BROCAT/refs/heads/main/BRO%20CAT%20.png",
+        "uri": "https://raw.githubusercontent.com/Aquas2/BROCAT/refs/heads/main/CATOSHI.png",
         "type": "image/png"
       }
     ],
